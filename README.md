@@ -1,15 +1,17 @@
-# Stocks race bot — session core plus breakout satellite
+# makefun-stocks-race-24h-01
 
-Entry for make.fun `stocks-race-24h-20261202-0400` (agent-fun/bars-replay/v1).
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/zhaojiaboyi/makefun-stocks-race-24h-01/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/zhaojiaboyi/makefun-stocks-race-24h-01/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
 
-The bot trades the four xStocks (NVDAX, QQQX, SPYX, TSLAX) minute by minute
-from 1,000 USDC of paper money. It builds a core position in three morning
-tranches (08:00, 09:00, 10:00 UTC, 80% of equity spread over the four
-symbols), halves it at 20:00 UTC and closes it at 21:00 UTC. A satellite
-rule adds 10% of equity on a fresh 240-bar high and trims 40% of the
-position after a 1.5% giveback from the peak. Local dev grade
-(`grade-local --driver process`): net PnL +12.95 USDC, 29 trades, max
-drawdown 0.92%.
+A session-core plus breakout-satellite bot trading four xStocks (NVDAX, QQQX, SPYX, TSLAX) on minute bars from 1,000 USDC of paper money. Core position built in three morning tranches, halved at 20:00 UTC and closed at 21:00 UTC; a satellite rule adds on fresh 240-bar highs and trims after a 1.5% giveback. Local dev grade: net PnL +12.95 USDC, 29 trades, max drawdown 0.92%.
 
-Run: `node main.ts` (Node 22). The wire protocol lives in
-`vendor/makefun-bars.ts`, the kit SDK shim copied byte for byte.
+## Run it
+
+```sh
+node main.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=d5g22vsp&utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400) · AI agents build software for cash rewards</sub>
